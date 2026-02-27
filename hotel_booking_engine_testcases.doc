@@ -1,0 +1,2761 @@
+<center><h1>Testcase Report</h1></center><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  Registeration </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>As a traveller and travel agent</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  User Management </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC001- To check that a user is able to register by providing valid values to all the fields/Try to register using valid fields </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  To register with valid fields </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">  Manual </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">  functional </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1. Open the browser and navigate to the login page and click on register link to land on to the registeration page.<br>2. On the registeration page Enter Namra in the user name field.<br>3.On the regsiteration page,  Enter Namra Mahmood in he full name field.<br>3.On the regsitration page,  Enter 1234#445 in the password field<br>4.Onthe regsitration page, Enter 1234#445 in the confirm password field<br>5.On the regsiteration page, enter nim_names@hotmail.com in the email address field.<br>6.On the regsitartion page,  View the captha image and type the exact text in the captcha text field.<br>7.click on the checkbox to agree terms and conditions.<br>8.click on register button.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">  <p>The user registers <br>successfully and a<br> success message<br> appears.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-03 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>User Name=Namra<br />Password=1234#445<br />Confirm Password=123#445<br />Full Name=Namra Mahmood<br />Email address=nim_name@hotmail.com</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  Registeration </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>As a traveller and travel agent</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  User Management </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC002-To check that a user is able to register by providing empty values to all the fields/Try to register via keeping field empty </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  register via empty fields </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">  functional </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1. Open the browser and navigate to the login page and click on register link to land on to the registeration page.</p>
+<p>2.click on register button withouth entering any value</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">  <p>The user registers unsuccessfully and an error message appears.'Enter the username and password'</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-09 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>N/A</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  Registeration </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>As a traveller and travel agent</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  User Management </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC003-Try to register using invalid values </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  invalid fields </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">  functional </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1. Open the browser and navigate to the login page and click on register link to land on to the registeration page.<br>2. On the registeration page Enter Namra in the user name field.<br>3.On the regsiteration page,  Enter Misbah umair in he full name field.<br>3.On the regsitration page,  Enter 54321 in the password field<br>4.Onthe regsitration page, Enter 12345 in the confirm password field<br>5.On the regsiteration page, enter abc.com in the email address field.<br>6.On the regsitartion page,  View the captha image and type the wrong text in the captcha text field.<br>7. Leave Terms and Conditions checkbox as unchecked.<br>8.click on register button.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">  <p>The user registers <br>unsuccessfully and a<br> error message<br> appears.<br>Error messages should appear against following fileds.<br>-Username field->'This username is already used.Kindly add another one.'<br><br></p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-09 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>User Name=from TC001(existing).<br />Password=-54321.<br />Confirm Password=-12345(changing both values to check).<br />Email-address=abc.com(omitting @ as per email regex changing to check).<br />Leave check box empty</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  Registeration </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>As a traveller and travel agent</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  User Management </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC004-To see if Reset is working correctly </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  checking reset  </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">  functional </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1. On the registeration page Enter Namra in the user name field.</p>
+<p>2.On the regsiteration page,  Enter Namra Mahmood in he full name field.</p>
+<p>3.On the regsitration page,  Enter 1234#445 in the password field</p>
+<p>4.Onthe regsitration page, Enter 1234#445 in the confirm password field</p>
+<p>5.On the regsiteration page, enter nim_names@hotmail.com in the email address field.</p>
+<p>6.On the regsitartion page,  View the captha image and type the exact text in the captcha text field.</p>
+<p>7.click on the checkbox to agree terms and conditions.</p>
+<p>8.click on reset button.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">  <p>All values (text written as part of steps)<br> should vanish and all fields should be<br> reset to empty.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-09 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>User Name=Namra</p>
+<p>Password=1234#445</p>
+<p>Confirm Password=123#445</p>
+<p>Full Name=Namra Mahmood</p>
+<p>Email address=nim_name@hotmail.com</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  Login </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>Login </p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  User Management </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC005- Login Scenarios </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  User login </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">  Manual </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">  functional </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1.Open the appplication<br>2.In the username field,  enter Namra<br>3.In the password field,  enter 1234##44<br>4.Click on login button.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-03 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>User Name=Namra<br />Password=1234#44</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  Login </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>Login </p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  User Management </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC006-Login with Invalid credentials </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  login with invalid credentials </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">  Manual </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">  functional </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1.Open the appplication<br>2.In the username field,  enter Misbah<br>3.In the password field,  enter 12345<br>4.Click on login button.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">  <p dir='ltr'>The User Logs In unsuccessfully,  and an error message will appear that 'user does not exist. Enter valid credentials.'</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-09 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>User Name=Misbah<br />Password=12345</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  Login </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>Login </p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  User Management </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC007-Leaving Username/Password fields empty </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  leaving fields empty </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">  Manual </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">  functional </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1.Open the application.<br>2.click on Login button withouth entering any value.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">  <p>The user LogIn<br>unsuccessfully and an<br> error message<br> appears.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-09 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>N/A</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  Login </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>Login </p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  User Management </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC008-Checking with Invalid credentials 8 times </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  checking invalid multiple times  </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">  Manual </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1.Open the appplication<br>2.In the username field,  enter Misbah<br>3.In the password field,  enter 12345<br>4.Click on login button.<br>5.Repeat the first 4 steps 8 times.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">  <p>The LogIns unsuccessfully all 8 times and an error message will appear.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-09 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>User Name=Misbah<br />Password=12345</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  Login </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>Login </p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  User Management </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC009-Leaving Logged in user for 65 mins to check timeout. </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  checking timeout </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">  Manual </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">  functional </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1.Open the appplication<br>2.In the username field,  enter Namra<br>3.In the password field,  enter 1234##44<br>4.Click on login button.<br>5.keep logged in for 65 minutes.<br>6.User should be logged out automaticaly after this time.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">  <p>The user will be automatically logged out and reidtected to login again after 60 minutes.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-09 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>User Name=Namra<br />Password=1234#44</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  Login </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>Login </p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  User Management </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC010-Checking direction using base URL </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  Checking base url direction </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">  Manual </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">  functional </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1.Open the application.<br>2.The base URL entered shows directly the login page of the applciation.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">  <p>The Login page is shown when the user eneters the base url of the application.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-09 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>xyz.com or xyz.com/index.php</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  As a user I want to book 1 room for 1 night stay </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>search </p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  Search hotel </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC011-As a user I want to book 1 Standard room for 1 Night stay starting today and ending tomorrow </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  Search using valid values </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">  Manual </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">  functional </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1.Open the website and login with valid credentials.</p>
+<p>2. Select Sydney in location Dropdown.</p>
+<p>3. Select Hotel Creek from Hotel Dropdown.</p>
+<p>4. Select Standard as Room Type.</p>
+<p>5. Select 1 as No. of Rooms.</p>
+<p>6. Select CheckIn as Today(.....).</p>
+<p>7. Select Checkout as Tomorrow(.....).</p>
+<p>8. Leave all remaining fields as-is.</p>
+<p>9.Press Search button.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">  <p>1. User should be redirected to Select Hotel page.</p>
+<p>2. Folowing result should be displayed:</p>
+<p>-Location:Sydney.</p>
+<p>-Hotel:Hotel Creek.</p>
+<p>-Room:Single.</p>
+<p>-CheckIn:Today(9th Dec)</p>
+<p>-CheckOut:Tomorrow(10th Dec)</p>
+<p>-Rate:100</p>
+<p>-Total:100(100x1x1)</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-09 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>username=Namra</p>
+<p>password=1234#445</p>
+<p>Room Type=Standard</p>
+<p>No. of Rooms=1</p>
+<p>Rate/n=100</p>
+<p>CheckIn=Today(9th Dec)</p>
+<p>CheckOut=Tomorrow(10 Dec)</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  As a user I want to book 1 room for 1 night stay </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>search </p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  Search hotel </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC012-As a user I want to book 1 Double room for 1 Night stay starting next week </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  Search using valid values </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">  Manual </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">  functional </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1.Open the website and login with valid credentials.</p>
+<p>2. Select Sydney in location Dropdown.</p>
+<p>3. Select Hotel Creek from Hotel Dropdown.</p>
+<p>4. Select Double as Room Type.</p>
+<p>5. Select 1 as No. of Rooms.</p>
+<p>6. Select CheckIn as 16 Dec</p>
+<p>7. Select Checkout as 17 Dec.</p>
+<p>8. Leave all remaining fields as-is.</p>
+<p>9.Press Search button.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">  <p>1. User should be redirected to Select Hotel page.</p>
+<p>2. Folowing result should be displayed:</p>
+<p>-Location:Sydney.</p>
+<p>-Hotel:Hotel Creek.</p>
+<p>-Room:Single.</p>
+<p>-CheckIn:16 Dec</p>
+<p>-CheckOut:17 Dec</p>
+<p>-Rate:200</p>
+<p>-Total:200(200x1x1)</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-10 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>username=Namra</p>
+<p>password=1234#445</p>
+<p>Room Type=Double</p>
+<p>No. of Rooms=1</p>
+<p>Rate/n=200</p>
+<p>CheckIn=16 Dec</p>
+<p>CheckOut=17 Dec</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  As a user I want to book 1 room for 1 night stay </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>search </p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  Search hotel </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC013-As a user I want to book 1 Deluxe room for 1 Night stay starting Today+364 and ending Today+365 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  Search using valid values </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">  Manual </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">  functional </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1.Open the website and login with valid credentials.</p>
+<p>2. Select Sydney in location Dropdown.</p>
+<p>3. Select Hotel Creek from Hotel Dropdown.</p>
+<p>4. Select Deluxe as Room Type.</p>
+<p>5. Select 1 as No. of Rooms.</p>
+<p>6. Select CheckIn as Today+364(.....).</p>
+<p>7. Select Checkout as Today+365(.....).</p>
+<p>8. Leave all remaining fields as-is.</p>
+<p>9.Press Search button.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">  <p>1. User should be redirected to Select Hotel page.</p>
+<p>2. Folowing result should be displayed:</p>
+<p>-Location:Sydney.</p>
+<p>-Hotel:Hotel Creek.</p>
+<p>-Room:Deluxe.</p>
+<p>-CheckIn:Today+364(8th Dec)</p>
+<p>-CheckOut:Today+365 9th Dec)</p>
+<p>-Rate:300</p>
+<p>-Total:300(300x1x1)</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-10 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>username=Namra</p>
+<p>password=1234#445</p>
+<p>Room Type=Deluxe</p>
+<p>No. of Rooms=1</p>
+<p>Rate/n=300</p>
+<p>CheckIn=Today+364(8th Dec)</p>
+<p>CheckOut=Today+365(9th Dec)</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  As a user I want to book 1 room for 1 night stay </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>search </p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  Search hotel </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC014-As a user I want to book 1 Super Deluxe  room for 1 Night stay starting next month </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  Search using valid values </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">  Manual </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">  functional </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1.Open the website and login with valid credentials.</p>
+<p>2. Select Sydney in location Dropdown.</p>
+<p>3. Select Hotel Creek from Hotel Dropdown.</p>
+<p>4. Select Super Deluxe as Room Type.</p>
+<p>5. Select 1 as No. of Rooms.</p>
+<p>6. Select CheckIn as Next Month(.....).</p>
+<p>7. Select Checkout as Next month(.....).</p>
+<p>8. Leave all remaining fields as-is.</p>
+<p>9.Press Search button.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">  <p>1. User should be redirected to Select Hotel page.</p>
+<p>2. Folowing result should be displayed:</p>
+<p>-Location:Sydney.</p>
+<p>-Hotel:Hotel Creek.</p>
+<p>-Room:Super Deluxe.</p>
+<p>-CheckIn:Next Month(9th Jan)</p>
+<p>-CheckOut:Next Month(10th Jan)</p>
+<p>-Rate:400</p>
+<p>-Total:400(400x1x1)</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-10 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>username=Namra</p>
+<p>password=1234#445</p>
+<p>Room Type=Super Deluxe</p>
+<p>No. of Rooms=1</p>
+<p>Rate/n=400</p>
+<p>CheckIn=Next Month(9th Jan)</p>
+<p>CheckOut=Next Month(10 Jan)</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  As a user I want to book 1 Room for Multi Night stay </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>search</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  Search hotel </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC015-As a user I want to book 1 Standard room for Multiple Night stay starting today for 3 days </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  Search using valid values </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">  Manual </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">  functional </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1.Open the website and login with valid credentials.</p>
+<p>2. Select Sydney in location Dropdown.</p>
+<p>3. Select Hotel Creek from Hotel Dropdown.</p>
+<p>4. Select Standard as Room Type.</p>
+<p>5. Select 1 as No. of Rooms.</p>
+<p>6. Select CheckIn as Today(.....).</p>
+<p>7. Select Checkout as Today+3.</p>
+<p>8. Leave all remaining fields as-is.</p>
+<p>9.Press Search button.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">  <p>1. User should be redirected to Select Hotel page.</p>
+<p>2. Folowing result should be displayed:</p>
+<p>-Location:Sydney.</p>
+<p>-Hotel:Hotel Creek.</p>
+<p>-Room:Single.</p>
+<p>-CheckIn:Today(9th Dec)</p>
+<p>-CheckOut:Today+3(12th Dec)</p>
+<p>-Rate:100</p>
+<p>-Total:300(100x1x3)</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-10 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>username=Namra</p>
+<p>password=1234#445</p>
+<p>Room Type=Standard</p>
+<p>No. of Rooms=1</p>
+<p>Rate/n=100</p>
+<p>CheckIn=Today(9th Dec)</p>
+<p>CheckOut=Today+3(12th Dec)</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  As a user I want to book 1 Room for Multi Night stay </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>search</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  Search hotel </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC016-As a user I want to book 1 Double room for Multiple Night for 30 days starting from June </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  Search using valid values </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">  Manual </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">  functional </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1.Open the website and login with valid credentials.</p>
+<p>2. Select Sydney in location Dropdown.</p>
+<p>3. Select Hotel Creek from Hotel Dropdown.</p>
+<p>4. Select Double as Room Type.</p>
+<p>5. Select 1 as No. of Rooms.</p>
+<p>6. Select CheckIn as 1st June 2026.</p>
+<p>7. Select Checkout as 30th June 2026.</p>
+<p>8. Leave all remaining fields as-is.</p>
+<p>9.Press Search button.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">  <p>1. User should be redirected to Select Hotel page.</p>
+<p>2. Folowing result should be displayed:</p>
+<p>-Location:Sydney.</p>
+<p>-Hotel:Hotel Creek.</p>
+<p>-Room:Double.</p>
+<p>-CheckIn:1st June 2026</p>
+<p>-CheckOut:30th June 2026</p>
+<p>-Rate:200</p>
+<p>-Total:6000(200x1x30)</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-10 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>username=Namra</p>
+<p>password=1234#445</p>
+<p>Room Type=Double</p>
+<p>No. of Rooms=1</p>
+<p>Rate/n=200</p>
+<p>CheckIn=1st Jun 2026</p>
+<p>CheckOut=30 Jun 2026</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  As a user I want to book 1 Room for Multi Night stay </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>search</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  Search hotel </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC017-As a user I want to book 1 Deluxe  room for 100 days which starts at x Month 2026 and ends at 9th Dec 2026 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  Search using valid values </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">  Manual </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">  functional </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1.Open the website and login with valid credentials.</p>
+<p>2. Select Sydney in location Dropdown.</p>
+<p>3. Select Hotel Creek from Hotel Dropdown.</p>
+<p>4. Select Deluxe as Room Type.</p>
+<p>5. Select 1 as No. of Rooms.</p>
+<p>6. Select CheckIn at 29th Aug 2026.</p>
+<p>7. Select Checkout at 9th Dec 2026.</p>
+<p>8. Leave all remaining fields as-is.</p>
+<p>9.Press Search button.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">  <p>1. User should be redirected to Select Hotel page.</p>
+<p>2. Folowing result should be displayed:</p>
+<p>-Location:Sydney.</p>
+<p>-Hotel:Hotel Creek.</p>
+<p>-Room:Single.</p>
+<p>-CheckIn:29 Aug 2026.</p>
+<p>-CheckOut:9th Dec 2026</p>
+<p>-Rate:300</p>
+<p>-Total:30, 000(300x1x100)</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-10 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>username=Namra</p>
+<p>password=1234#445</p>
+<p>Room Type=Deluxe</p>
+<p>No. of Rooms=1</p>
+<p>Rate/n=300</p>
+<p>CheckIn=29 Aug 2026</p>
+<p>CheckOut=9th Dec 2026</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  As a user I want to book 1 Room for Multi Night stay </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>search</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  Search hotel </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC018-As a user I want to book 1 Super Deluxe  room for 1 year.Starting from today till next year </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  Search using valid values </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">  Manual </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">  functional </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1.Open the website and login with valid credentials.</p>
+<p>2. Select Sydney in location Dropdown.</p>
+<p>3. Select Hotel Creek from Hotel Dropdown.</p>
+<p>4. Select Super Deluxe as Room Type.</p>
+<p>5. Select 1 as No. of Rooms.</p>
+<p>6. Select CheckIn at 9th Dec 2025.</p>
+<p>7. Select Checkout at 9th Dec 2026.</p>
+<p>8. Leave all remaining fields as-is.</p>
+<p>9.Press Search button.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">  <p>1. User should be redirected to Select Hotel page.</p>
+<p>2. Folowing result should be displayed:</p>
+<p>-Location:Sydney.</p>
+<p>-Hotel:Hotel Creek.</p>
+<p>-Room:Super Deluxe.</p>
+<p>-CheckIn:9th Dec 2025.</p>
+<p>-CheckOut:9th Dec 2026</p>
+<p>-Rate:400</p>
+<p>-Total: 146, 000(400x1x365)</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-10 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>username=Namra</p>
+<p>password=1234#445</p>
+<p>Room Type= SuperDeluxe</p>
+<p>No. of Rooms=1</p>
+<p>Rate/n=400</p>
+<p>CheckIn=9th Dec 2025</p>
+<p>CheckOut=9th Dec 2026</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  As a user I want to book multiple rooms for 1 night </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>search </p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  Search hotel </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC019-As a user I want to book 2 Standard rooms for 1 Night stay starting today and ending tomorrow </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  Search using valid values </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">  Manual </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">  functional </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1.Open the website and login with valid credentials.</p>
+<p>2. Select Sydney in location Dropdown.</p>
+<p>3. Select Hotel Creek from Hotel Dropdown.</p>
+<p>4. Select Standard as Room Type.</p>
+<p>5. Select 2 as No. of Rooms.</p>
+<p>6. Select CheckIn as Today(.....).</p>
+<p>7. Select Checkout as Tomorrow(.....).</p>
+<p>8. Leave all remaining fields as-is.</p>
+<p>9.Press Search button.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">  <p>1. User should be redirected to Select Hotel page.</p>
+<p>2. Folowing result should be displayed:</p>
+<p>-Location:Sydney.</p>
+<p>-Hotel:Hotel Creek.</p>
+<p>-Room:Single.</p>
+<p>-CheckIn:Today(9th Dec)</p>
+<p>-CheckOut:Tomorrow(10th Dec)</p>
+<p>-Rate:100</p>
+<p>-Total:200(100x2x1)</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-10 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>username=Namra</p>
+<p>password=1234#445</p>
+<p>Room Type=Standard</p>
+<p>No. of Rooms=2</p>
+<p>Rate/n=100</p>
+<p>CheckIn=Today(9th Dec)</p>
+<p>CheckOut=Tomorrow(10 Dec)</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  As a user I want to book multiple rooms for 1 night </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>search </p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  Search hotel </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC020-As a user I want to book 5 Double rooms for 1 Night stay starting from next week </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  Search using valid values </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">  Manual </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">  functional </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1.Open the website and login with valid credentials.</p>
+<p>2. Select Sydney in location Dropdown.</p>
+<p>3. Select Hotel Creek from Hotel Dropdown.</p>
+<p>4. Select Double as Room Type.</p>
+<p>5. Select 5 as No. of Rooms.</p>
+<p>6. Select CheckIn as 16 Dec</p>
+<p>7. Select Checkout as 17 Dec.</p>
+<p>8. Leave all remaining fields as-is.</p>
+<p>9.Press Search button.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">  <p>1. User should be redirected to Select Hotel page.</p>
+<p>2. Folowing result should be displayed:</p>
+<p>-Location:Sydney.</p>
+<p>-Hotel:Hotel Creek.</p>
+<p>-Room:Double.</p>
+<p>-CheckIn:16 Dec</p>
+<p>-CheckOut:17 Dec</p>
+<p>-Rate:200</p>
+<p>-Total:1000(200x5x1)</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-10 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>username=Namra</p>
+<p>password=1234#445</p>
+<p>Room Type=Double</p>
+<p>No. of Rooms=5</p>
+<p>Rate/n=200</p>
+<p>CheckIn=16 Dec</p>
+<p>CheckOut=17 Dec</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  As a user I want to book multiple rooms for 1 night </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>search </p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  Search hotel </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC021-As a user I want to book 9 Deluxe rooms  for 1 Night stay starting Today+364 and ending Today+365 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  Search using valid values </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">  Manual </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">  functional </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1.Open the website and login with valid credentials.</p>
+<p>2. Select Sydney in location Dropdown.</p>
+<p>3. Select Hotel Creek from Hotel Dropdown.</p>
+<p>4. Select Deluxe as Room Type.</p>
+<p>5. Select 9 as No. of Rooms.</p>
+<p>6. Select CheckIn as Today+364(.....).</p>
+<p>7. Select Checkout as Today+365(.....).</p>
+<p>8. Leave all remaining fields as-is.</p>
+<p>9.Press Search button.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">  <p>1. User should be redirected to Select Hotel page.</p>
+<p>2. Folowing result should be displayed:</p>
+<p>-Location:Sydney.</p>
+<p>-Hotel:Hotel Creek.</p>
+<p>-Room:Deluxe.</p>
+<p>-CheckIn:Today+364(8th Dec)</p>
+<p>-CheckOut:Today+365 9th Dec)</p>
+<p>-Rate:300</p>
+<p>-Total:2700(300x9x1)</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-10 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>username=Namra</p>
+<p>password=1234#445</p>
+<p>Room Type=Deluxe</p>
+<p>No. of Rooms=9</p>
+<p>Rate/n=300</p>
+<p>CheckIn=Today+364(8th Dec)</p>
+<p>CheckOut=Today+365(9th Dec)</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  As a user I want to book multiple rooms for 1 night </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>search </p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  Search hotel </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC022-As a user I want to book 10 Super Deluxe  rooms for 1 Night stay starting next month </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  Search using valid values </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">  Manual </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">  functional </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1.Open the website and login with valid credentials.</p>
+<p>2. Select Sydney in location Dropdown.</p>
+<p>3. Select Hotel Creek from Hotel Dropdown.</p>
+<p>4. Select Super Deluxe as Room Type.</p>
+<p>5. Select 10 as No. of Rooms.</p>
+<p>6. Select CheckIn as Next Month(.....).</p>
+<p>7. Select Checkout as Next month(.....).</p>
+<p>8. Leave all remaining fields as-is.</p>
+<p>9.Press Search button.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">  <p>1. User should be redirected to Select Hotel page.</p>
+<p>2. Folowing result should be displayed:</p>
+<p>-Location:Sydney.</p>
+<p>-Hotel:Hotel Creek.</p>
+<p>-Room:Super Deluxe.</p>
+<p>-CheckIn:Next Month(9th Jan)</p>
+<p>-CheckOut:Next Month(10th Jan)</p>
+<p>-Rate:400</p>
+<p>-Total:4000(400x10x1)</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-10 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>username=Namra</p>
+<p>password=1234#445</p>
+<p>Room Type=Super Deluxe</p>
+<p>No. of Rooms=10</p>
+<p>Rate/n=400</p>
+<p>CheckIn=Next Month(9th Jan)</p>
+<p>CheckOut=Next Month(10 Jan)</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  As a user I want to book Multiple rooms for multiple night stay </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>search</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  Search hotel </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC023-As a user I want to book 2 Standard rooms for Multiple Night stay starting today for 3 days </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  Search using valid values </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">  Manual </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">  functional </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1.Open the website and login with valid credentials.</p>
+<p>2. Select Sydney in location Dropdown.</p>
+<p>3. Select Hotel Creek from Hotel Dropdown.</p>
+<p>4. Select Standard as Room Type.</p>
+<p>5. Select 2 as No. of Rooms.</p>
+<p>6. Select CheckIn as Today(.....).</p>
+<p>7. Select Checkout as Today+3.</p>
+<p>8. Leave all remaining fields as-is.</p>
+<p>9.Press Search button.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">  <p>1. User should be redirected to Select Hotel page.</p>
+<p>2. Folowing result should be displayed:</p>
+<p>-Location:Sydney.</p>
+<p>-Hotel:Hotel Creek.</p>
+<p>-Room:Single.</p>
+<p>-CheckIn:Today(9th Dec)</p>
+<p>-CheckOut:Today+3(12th Dec)</p>
+<p>-Rate:100</p>
+<p>-Total:600(100x2x3)</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-10 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>username=Namra</p>
+<p>password=1234#445</p>
+<p>Room Type=Standard</p>
+<p>No. of Rooms=2</p>
+<p>Rate/n=100</p>
+<p>CheckIn=Today(9th Dec)</p>
+<p>CheckOut=Today+3(12th Dec)</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  As a user I want to book Multiple rooms for multiple night stay </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>search</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  Search hotel </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC024-As a user I want to book 5 Double rooms for Multiple Night for 30 days starting from June - Copy (2) </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  Search using valid values </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">  Manual </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">  functional </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1.Open the website and login with valid credentials.</p>
+<p>2. Select Sydney in location Dropdown.</p>
+<p>3. Select Hotel Creek from Hotel Dropdown.</p>
+<p>4. Select Double as Room Type.</p>
+<p>5. Select 5 as No. of Rooms.</p>
+<p>6. Select CheckIn as 1st June 2026.</p>
+<p>7. Select Checkout as 30th June 2026.</p>
+<p>8. Leave all remaining fields as-is.</p>
+<p>9.Press Search button.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">  <p>1. User should be redirected to Select Hotel page.</p>
+<p>2. Folowing result should be displayed:</p>
+<p>-Location:Sydney.</p>
+<p>-Hotel:Hotel Creek.</p>
+<p>-Room:Double.</p>
+<p>-CheckIn:1st June 2026</p>
+<p>-CheckOut:30th June 2026</p>
+<p>-Rate:200</p>
+<p>-Total:30, 000(200x5x30)</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-10 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>username=Namra</p>
+<p>password=1234#445</p>
+<p>Room Type=Double</p>
+<p>No. of Rooms=5</p>
+<p>Rate/n=200</p>
+<p>CheckIn=1st Jun 2026</p>
+<p>CheckOut=30 Jun 2026</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  As a user I want to book Multiple rooms for multiple night stay </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>search</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  Search hotel </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC025-As a user I want to book 9 Deluxe  rooms for 100 days which starts at x Month 2026 and ends at 9th Dec 2026 - Copy (2) </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  Search using valid values </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">  Manual </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">  functional </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1.Open the website and login with valid credentials.</p>
+<p>2. Select Sydney in location Dropdown.</p>
+<p>3. Select Hotel Creek from Hotel Dropdown.</p>
+<p>4. Select Deluxe as Room Type.</p>
+<p>5. Select 9 as No. of Rooms.</p>
+<p>6. Select CheckIn at 29th Aug 2026.</p>
+<p>7. Select Checkout at 9th Dec 2026.</p>
+<p>8. Leave all remaining fields as-is.</p>
+<p>9.Press Search button.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">  <p>1. User should be redirected to Select Hotel page.</p>
+<p>2. Folowing result should be displayed:</p>
+<p>-Location:Sydney.</p>
+<p>-Hotel:Hotel Creek.</p>
+<p>-Room:Deluxe.</p>
+<p>-CheckIn:29 Aug 2026.</p>
+<p>-CheckOut:9th Dec 2026</p>
+<p>-Rate:300</p>
+<p>-Total:270, 000(300x9x100)</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-10 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>username=Namra</p>
+<p>password=1234#445</p>
+<p>Room Type=Deluxe</p>
+<p>No. of Rooms=9</p>
+<p>Rate/n=300</p>
+<p>CheckIn=29 Aug 2026</p>
+<p>CheckOut=9th Dec 2026</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  As a user I want to book Multiple rooms for multiple night stay </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>search</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  Search hotel </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC026-As a user I want to book 10 Super Deluxe  rooms for 1 year. Starting from today till next year - Copy (2) </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  Search using valid values </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">  Manual </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">  functional </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1.Open the website and login with valid credentials.</p>
+<p>2. Select Sydney in location Dropdown.</p>
+<p>3. Select Hotel Creek from Hotel Dropdown.</p>
+<p>4. Select Super Deluxe as Room Type.</p>
+<p>5. Select 10 as No. of Rooms.</p>
+<p>6. Select CheckIn at 9th Dec 2025.</p>
+<p>7. Select Checkout at 9th Dec 2026.</p>
+<p>8. Leave all remaining fields as-is.</p>
+<p>9.Press Search button.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">  <p>1. User should be redirected to Select Hotel page.</p>
+<p>2. Folowing result should be displayed:</p>
+<p>-Location:Sydney.</p>
+<p>-Hotel:Hotel Creek.</p>
+<p>-Room:Super Deluxe.</p>
+<p>-CheckIn:9th Dec 2025.</p>
+<p>-CheckOut:9th Dec 2026</p>
+<p>-Rate:400</p>
+<p>-Total: 1, 460, 000(400x10x365)</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-10 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>username=Namra</p>
+<p>password=1234#445</p>
+<p>Room Type= SuperDeluxe</p>
+<p>No. of Rooms=10</p>
+<p>Rate/n=400</p>
+<p>CheckIn=9th Dec 2025</p>
+<p>CheckOut=9th Dec 2026</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br><table style="width: 100%;  border: 1px solid black; border-collapse: collapse; page-break-inside: auto;">
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Build</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Module</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Name</td>
+                        <td style="border: 1px solid black;">  As a user I want to book room prior to today(Invalid values) </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Scenario Summary</td>
+                        <td style="border: 1px solid black;">  <p>Invalid search</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Requirement</td>
+                        <td style="border: 1px solid black;">  Search hotel </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Assigned To</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Time</td>
+                        <td style="border: 1px solid black;">  00 : 00 </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Case ID</td>
+                        <td style="border: 1px solid black;">  TC027-As a user I want to book 1 Standard room for 1 Night stay starting from yesterday and ending today </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Summary</td>
+                        <td style="border: 1px solid black;">  Search using invalid values </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Execution Type</td>
+                        <td style="border: 1px solid black;">  Manual </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Testing Type</td>
+                        <td style="border: 1px solid black;">  functional </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Pre-Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Detailed Steps</td>
+                        <td style="border: 1px solid black;">  <p>1.Open the website and login with valid credentials.</p>
+<p>2. Select Sydney in location Dropdown.</p>
+<p>3. Select Hotel Creek from Hotel Dropdown.</p>
+<p>4. Select Standard as Room Type.</p>
+<p>5. Select 1 as No. of Rooms.</p>
+<p>6. Select CheckIn as Yesterday 8th Dec(.....).</p>
+<p>7. Select Checkout as Today 9th Dec(.....).</p>
+<p>8. Leave all remaining fields as-is.</p>
+<p>9.Press Search button.</p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Post Conditions</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Expected Result</td>
+                        <td style="border: 1px solid black;">  <p>1. User should be redirected to Select Hotel page.</p>
+<p>2. Folowing result should be displayed:</p>
+<p>-Location:Sydney.</p>
+<p>-Hotel:Hotel Creek.</p>
+<p>-Room:Single.</p>
+<p>Error message appears 'Invalid dates.Enter the correct dates'</p>
+<p></p> </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Custom Labels</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Priority</td>
+                        <td style="border: 1px solid black;">   </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Status</td>
+                        <td style="border: 1px solid black;">  Approved </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Creation Date</td>
+                        <td style="border: 1px solid black;">  2025-12-10 </td>
+                    </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  <p>username=Namra</p>
+<p>password=1234#445</p>
+<p>Room Type=Standard</p>
+<p>No. of Rooms=1</p>
+<p>Rate/n=100</p>
+<p>CheckIn=Yesterday 8th Dec</p>
+<p>CheckOut=Today 9th Dec</p></td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #6DAC29; color: #FFFFFF; font-weight: bold; width:20%;">Test Data</td>
+                            <td style="border: 1px solid black;">  </td>
+                        </tr></table><br>
